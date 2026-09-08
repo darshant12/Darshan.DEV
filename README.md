@@ -3,7 +3,7 @@
 A complete, responsive personal portfolio website and dedicated internship project showcase built to present my skills, technical projects, work experience, and educational background.
 
 ## 🚀 Live Demo
-- **Main Portfolio:** https://darshan-dev-five.vercel.app/ (or https://personal-portfolio-aqpm.vercel.app/)
+- **Main Portfolio:** https://darshan-dev-five.vercel.app/ 
 - **Internship Showcase:** `internship-projects.html`
 
 ## 🎯 Overview & Key Highlights
