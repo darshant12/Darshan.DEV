@@ -138,10 +138,12 @@ document.addEventListener('DOMContentLoaded', () => {
     
     window.addEventListener('scroll', () => {
         // Navbar shadow
-        if (window.scrollY > 50) {
-            navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.5)';
-        } else {
-            navbar.style.boxShadow = 'none';
+        if (navbar) {
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.5)';
+            } else {
+                navbar.style.boxShadow = 'none';
+            }
         }
 
         // Scroll to top button visibility
@@ -161,6 +163,109 @@ document.addEventListener('DOMContentLoaded', () => {
                 behavior: 'smooth'
             });
         });
+    }
+
+    // --- Internship Projects Filtering & Search Logic ---
+    const internshipGrid = document.getElementById('internshipGrid');
+    const searchInput = document.getElementById('projectSearch');
+    const clearSearchBtn = document.getElementById('clearSearch');
+    const resetSearchBtn = document.getElementById('resetSearchBtn');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const visibleCountEl = document.getElementById('visibleCount');
+    const noResultsEl = document.getElementById('noResults');
+
+    if (internshipGrid) {
+        const projectCards = internshipGrid.querySelectorAll('.internship-card');
+        let currentFilter = 'all';
+        let searchQuery = '';
+
+        function filterProjects() {
+            let visibleCount = 0;
+
+            projectCards.forEach(card => {
+                const category = card.getAttribute('data-category') || '';
+                const title = (card.getAttribute('data-title') || '').toLowerCase();
+                const tech = (card.getAttribute('data-tech') || '').toLowerCase();
+                const cardText = card.innerText.toLowerCase();
+
+                const matchesFilter = (currentFilter === 'all') || category.includes(currentFilter);
+                const matchesSearch = !searchQuery || 
+                                      title.includes(searchQuery) || 
+                                      tech.includes(searchQuery) || 
+                                      cardText.includes(searchQuery);
+
+                if (matchesFilter && matchesSearch) {
+                    card.style.display = 'flex';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            if (visibleCountEl) {
+                visibleCountEl.textContent = visibleCount;
+            }
+
+            if (noResultsEl) {
+                noResultsEl.style.display = (visibleCount === 0) ? 'block' : 'none';
+            }
+        }
+
+        // Filter button clicks
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentFilter = btn.getAttribute('data-filter');
+                filterProjects();
+            });
+        });
+
+        // Search input handling
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                searchQuery = e.target.value.trim().toLowerCase();
+                if (clearSearchBtn) {
+                    clearSearchBtn.style.display = searchQuery ? 'block' : 'none';
+                }
+                filterProjects();
+            });
+        }
+
+        // Clear search button
+        if (clearSearchBtn) {
+            clearSearchBtn.addEventListener('click', () => {
+                if (searchInput) {
+                    searchInput.value = '';
+                    searchQuery = '';
+                    clearSearchBtn.style.display = 'none';
+                    filterProjects();
+                    searchInput.focus();
+                }
+            });
+        }
+
+        // Reset search button from empty state
+        if (resetSearchBtn) {
+            resetSearchBtn.addEventListener('click', () => {
+                if (searchInput) {
+                    searchInput.value = '';
+                    searchQuery = '';
+                }
+                if (clearSearchBtn) {
+                    clearSearchBtn.style.display = 'none';
+                }
+                currentFilter = 'all';
+                filterButtons.forEach(b => {
+                    if (b.getAttribute('data-filter') === 'all') {
+                        b.classList.add('active');
+                    } else {
+                        b.classList.remove('active');
+                    }
+                });
+                filterProjects();
+            });
+        }
     }
 
 });
