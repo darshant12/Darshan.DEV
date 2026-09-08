@@ -24,16 +24,55 @@ const MIME_TYPES = {
 
 const server = http.createServer((req, res) => {
     let reqUrl = req.url.split('?')[0];
-    if (reqUrl === '/') reqUrl = '/index.html';
+    
+    // Decode and remove leading/trailing slashes and directory traversal
+    let cleanPath = decodeURIComponent(reqUrl).replace(/^(\.\.[\/\\])+/, '').replace(/^[/\\]+/, '');
+    
+    // Default to index.html if empty
+    if (!cleanPath || cleanPath === '') {
+        cleanPath = 'index.html';
+    }
 
-    const safePath = path.normalize(reqUrl).replace(/^(\.\.[\/\\])+/, '');
-    const filePath = path.join(BASE_DIR, safePath);
+    let filePath = path.resolve(BASE_DIR, cleanPath);
+
+    // Ensure resolved path stays within BASE_DIR
+    if (!filePath.startsWith(BASE_DIR)) {
+        res.writeHead(403, { 'Content-Type': 'text/html; charset=UTF-8' });
+        res.end('<h1>403 Forbidden</h1>');
+        return;
+    }
+
+    // Check if file exists, or if appending .html matches
+    if (!fs.existsSync(filePath)) {
+        if (fs.existsSync(filePath + '.html')) {
+            filePath = filePath + '.html';
+        }
+    }
 
     fs.stat(filePath, (err, stats) => {
-        if (err || !stats.isFile()) {
+        if (err) {
             res.writeHead(404, { 'Content-Type': 'text/html; charset=UTF-8' });
-            res.end(`<h1>404 Not Found</h1><p>The file <code>${reqUrl}</code> was not found.</p><a href="/">Back to Home</a>`);
+            res.end(`<!DOCTYPE html>
+<html>
+<head><title>404 Not Found</title></head>
+<body style="font-family: sans-serif; text-align: center; padding: 50px;">
+    <h1>404 - Page Not Found</h1>
+    <p>The requested file <code>${reqUrl}</code> could not be found.</p>
+    <p><a href="/" style="color: #06b6d4; text-decoration: none; font-weight: bold;">&larr; Back to Main Portfolio</a> | <a href="/internship-projects.html" style="color: #14b8a6; text-decoration: none; font-weight: bold;">Internship Showcase</a></p>
+</body>
+</html>`);
             return;
+        }
+
+        if (stats.isDirectory()) {
+            const indexFile = path.join(filePath, 'index.html');
+            if (fs.existsSync(indexFile)) {
+                filePath = indexFile;
+            } else {
+                res.writeHead(404, { 'Content-Type': 'text/html; charset=UTF-8' });
+                res.end('<h1>404 Not Found</h1>');
+                return;
+            }
         }
 
         const ext = path.extname(filePath).toLowerCase();
