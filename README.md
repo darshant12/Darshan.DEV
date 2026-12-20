@@ -1,47 +1,33 @@
-# Personal Portfolio & Veda Technologies Internship Showcase
+# Darshan T Kamati — Personal Portfolio
 
-A complete, responsive personal portfolio website and dedicated internship project showcase built to present my skills, technical projects, work experience, and educational background.
+A complete, responsive personal portfolio website and searchable GitHub project archive showcasing my full-stack engineering, AI/ML, and web development work.
 
 ## 🚀 Live Demo
-- **Main Portfolio:** https://darshan-dev-five.vercel.app/ (or https://personal-portfolio-aqpm.vercel.app/)
-- **Internship Showcase:** `internship-projects.html`
+- **Main Portfolio:** https://darshan-dev-five.vercel.app/
+- **All GitHub Projects:** [`projects.html`](projects.html)
+- **GitHub:** https://github.com/darshant12
 
-## 🎯 Overview & Key Highlights
-- **Current Role:** Web Development Intern at **Veda Technologies** (Online Internship | August 2026 – Present).
-- **Core Specializations:** Artificial Intelligence & Machine Learning (AI-ML), Python, Flask, REST APIs, JavaScript (ES6+), and Modern Frontend Architecture.
-- **Dedicated Internship Hub:** A dedicated showcase page ([`internship-projects.html`](internship-projects.html)) aggregating **12 web applications** built during the Veda Technologies internship with live search, category filtering, stats, and direct repository links.
+## 🎯 Overview
+- **Education:** B.E. in Artificial Intelligence & Machine Learning, SMVITM (2023–2027), Udupi, Karnataka.
+- **Core Specializations:** Full-Stack Web Development (React 18, Node.js, Express, Flask, MongoDB, Firebase Firestore), Machine Learning (Python, Scikit-Learn, TensorFlow, Streamlit), RESTful APIs, and modern responsive JavaScript (ES6+).
+- **Complete Project Hub:** Dedicated searchable & filterable archive ([`projects.html`](projects.html)) featuring **30 public GitHub projects**.
 
-## 💼 Veda Technologies Internship Projects (12 Repositories)
-1. **[Mock Chat UI](https://github.com/darshant12/Mock-Chat-UI)** – Real-time simulated chat app with dynamic bot responses and typing indicator.
-2. **[GitHub Profile Finder](https://github.com/darshant12/GitHub-Profile-Finder)** – GitHub user profile & repo discovery tool consuming GitHub REST API.
-3. **[Recipe Finder App](https://github.com/darshant12/Recipe-Finder-App)** – Culinary search application with ingredients list and step-by-step cooking modal.
-4. **[Memory Matching Game](https://github.com/darshant12/Memory-Matching-Game)** – Interactive 3D flip card memory game with move tracking and live timer.
-5. **[Weather Application](https://github.com/darshant12/Weather-Application)** – Live weather dashboard integrating OpenWeather REST API and geolocation.
-6. **[Expense Tracker](https://github.com/darshant12/Expense-Tracker)** – Personal budget & cashflow manager with LocalStorage persistence.
-7. **[Product Listing Page](https://github.com/darshant12/Product-Listing-Page)** – E-commerce product showcase with multi-attribute filtering, sorting & cart state.
-8. **[Quiz App](https://github.com/darshant12/QuizApp)** – Interactive timed multiple-choice quiz engine with score breakdown.
-9. **[Notes App](https://github.com/darshant12/Notes-App)** – Full CRUD note management app with color tagging and instant search.
-10. **[To-Do List App](https://github.com/darshant12/ToDolist)** – Task and productivity tracker with status filters and smooth transitions.
-11. **[Age Calculator](https://github.com/darshant12/Age-Calculator-)** – Chronological date calculator with leap year support and input validation.
-12. **[Smartwatch UI Demo](https://github.com/darshant12/Smartwatch)** – Digital smartwatch simulator with live system clock and stopwatch.
+## 🌟 Highlighted Projects
+1. **[Smart Hospital Navigation System](https://github.com/darshant12/Hospital-Navigation)** ([Live](https://hospital-navigation-beta.vercel.app/)) – Multi-floor indoor navigation with Dijkstra pathfinding, emergency rerouting, and QR check-in.
+2. **[VoiceIQ – AI Voice Analysis](https://github.com/darshant12/voice-IQ)** ([Live](https://voice-iq-tau.vercel.app/)) – Multi-task ML web platform for Gender, Emotion, and Age prediction from audio.
+3. **[SmartKrishi Share](https://github.com/darshant12/Smart-Krishi-)** ([Live](https://smart-krishi-3-djhd.onrender.com/)) – Full-stack agritech platform with equipment rental, marketplace, live mandi prices, and weather.
+4. **[Smart Civic Connect](https://github.com/darshant12/Smart_Civic)** ([Live](https://smart-civic-1-15mt.onrender.com/)) – Civic complaint reporting portal with Glassmorphism UI and JWT admin dashboard.
+5. **[Interactive Resume Builder](https://github.com/darshant12/-Resume-Builder)** – Real-time two-way data binding, 4 templates, live A4 overflow detection, and PDF export.
+6. **[PulseCMS](https://github.com/darshant12/Client-Side-Blog-CMS)** – Client-side Markdown blog CMS with CRUD, live preview, and JSON backup.
+7. **[Expenzr Pro](https://github.com/darshant12/Expense-Tracker-Web-Application)** – Expense tracker dashboard with SVG analytics, undoable deletes, and budget ceilings.
+8. **[Online Voting System](https://github.com/darshant12/Online-Voting-System)** ([Live](https://online-voting-system-tlqt.onrender.com/)) – Flask voting web app with live results tally.
+9. **[Agmarket Price Prediction](https://github.com/darshant12/Agmarket_Price_Prediction)** – Streamlit ML app for agricultural market price forecasting.
+10. **[HabitPulse](https://github.com/darshant12/Modern-Habit-Tracker-Web-App)** – Daily habit and streak tracking app.
 
-## 🛠️ Approach & Methodology
-1. **Semantic HTML5 Architecture:**
-   - Modular navigation, accessible section headers, micro-data tags, and semantic structure.
-2. **Modern Styling & Glassmorphism (CSS3):**
-   - Sleek dark and light theme switching with CSS variables and `localStorage` persistence.
-   - Fluid responsive grids and flexbox supporting mobile, tablet, and desktop viewports.
-   - Glassmorphism backdrop-blur effects, glowing status badges, and 3D card tilts.
-3. **Vanilla JavaScript (ES6+):**
-   - Asynchronous data fetching (`async/await`, Fetch API).
-   - Real-time client-side live search and category filtering for 12+ internship repositories.
-   - `IntersectionObserver` scroll-reveal animations and validated contact submission form.
-
-## 💻 Tech Stack
-- **Languages:** JavaScript (ES6+), Python, HTML5, CSS3, SQL
-- **Frameworks & Libraries:** Flask, Vanilla Tilt, Font Awesome, Google Fonts (Outfit)
-- **Deployment & Tools:** Git, GitHub, Vercel, Render
+## 🛠️ Tech Stack
+- **Languages:** Python, JavaScript (ES6+), Java, C, SQL, HTML5, CSS3
+- **Frameworks & Tools:** React 18, Node.js, Express.js, Flask, FastAPI, Tailwind CSS, Scikit-Learn, TensorFlow, Streamlit
+- **Databases & Deployment:** MongoDB, Firebase Firestore, MySQL, SQLite, Git, GitHub, Docker, Vercel, Render
 
 ---
-*Developed by Darshan T Kamati &bull; AI-ML Undergraduate & Web Development Intern @ Veda Technologies*
-
+*Designed & Built by Darshan T Kamati*

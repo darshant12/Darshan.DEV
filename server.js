@@ -58,7 +58,7 @@ const server = http.createServer((req, res) => {
 <body style="font-family: sans-serif; text-align: center; padding: 50px;">
     <h1>404 - Page Not Found</h1>
     <p>The requested file <code>${reqUrl}</code> could not be found.</p>
-    <p><a href="/" style="color: #06b6d4; text-decoration: none; font-weight: bold;">&larr; Back to Main Portfolio</a> | <a href="/internship-projects.html" style="color: #14b8a6; text-decoration: none; font-weight: bold;">Internship Showcase</a></p>
+    <p><a href="/" style="color: #06b6d4; text-decoration: none; font-weight: bold;">&larr; Back to Main Portfolio</a> | <a href="/projects.html" style="color: #14b8a6; text-decoration: none; font-weight: bold;">All GitHub Projects</a></p>
 </body>
 </html>`);
             return;
@@ -89,5 +89,5 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, () => {
     console.log(`🚀 Portfolio server running at http://localhost:${PORT}/`);
-    console.log(`📁 Internship Showcase: http://localhost:${PORT}/internship-projects.html`);
+    console.log(`📁 GitHub Projects Showcase: http://localhost:${PORT}/projects.html`);
 });

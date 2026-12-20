@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Projects Showcase | Darshan T Kamati</title>
+    <meta name="description" content="Complete showcase of 30 full-stack, AI/ML, and web development projects built by Darshan T Kamati on GitHub.">
+    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="internship-page">
+    <!-- Background Glow Blobs -->
+    <div class="bg-glow blob-1"></div>
+    <div class="bg-glow blob-2"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="internship-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">DARSHAN<span>.DEV</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-links"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a></li>
+                <li><a href="index.html#about" class="nav-links">About</a></li>
+                <li><a href="index.html#resume" class="nav-links">Education</a></li>
+                <li><a href="index.html#contact" class="nav-links btn-primary-outline">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="internship-main">
+        <!-- Hero Header -->
+        <header class="internship-hero section-padding">
+            <div class="hero-badge">
+                <i class="fa-brands fa-github"></i> github.com/darshant12
+            </div>
+            <h1 class="page-title">All <span class="gradient-text">GitHub Projects</span></h1>
+            <p class="internship-subtitle">
+                A complete, searchable collection of <strong>30 public software &amp; web projects</strong> built and published on my GitHub — spanning full-stack MERN/Firebase platforms, Python &amp; AI/ML applications, REST API integrations, productivity tools, and interactive browser apps.
+            </p>
+
+            <!-- Metrics -->
+            <div class="internship-stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="stat-number">30</div>
+                    <div class="stat-label">Projects Showcased</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Live Deployments</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div class="stat-number">AI / ML</div>
+                    <div class="stat-label">&amp; Full-Stack Apps</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Responsive UI</div>
+                </div>
+            </div>
+
+            <!-- Search & Filter Controls -->
+            <div class="internship-controls">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="projectSearch" placeholder="Search projects by name, skill, or tech (e.g. React, Python, API)..." aria-label="Search Projects">
+                    <button id="clearSearch" class="clear-search-btn" style="display: none;" aria-label="Clear Search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="filter-tabs" role="tablist">
+                    <button class="filter-btn active" data-filter="all">All Projects (30)</button>
+                    <button class="filter-btn" data-filter="fullstack"><i class="fa-solid fa-server"></i> Full-Stack</button>
+                    <button class="filter-btn" data-filter="aiml"><i class="fa-solid fa-brain"></i> AI &amp; ML</button>
+                    <button class="filter-btn" data-filter="api"><i class="fa-solid fa-network-wired"></i> APIs &amp; Data</button>
+                    <button class="filter-btn" data-filter="webapps"><i class="fa-solid fa-window-maximize"></i> Web Apps</button>
+                    <button class="filter-btn" data-filter="productivity"><i class="fa-solid fa-list-check"></i> Productivity</button>
+                    <button class="filter-btn" data-filter="interactive"><i class="fa-solid fa-gamepad"></i> Interactive</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Projects Grid Section -->
+        <section class="internship-projects-section section-padding" style="padding-top: 0;">
+            <div class="projects-count-bar">
+                <span>Showing <strong id="visibleCount">30</strong> of 30 Projects</span>
+                <a href="https://github.com/darshant12" target="_blank" class="internship-tag-badge"><i class="fa-brands fa-github"></i> @darshant12</a>
+            </div>
+
+            <div class="project-grid internship-grid" id="internshipGrid">
+
+                <!-- 1. Smart Hospital Navigation -->
+                <article class="project-card internship-card" data-category="fullstack webapps" data-title="Smart Hospital Navigation System" data-tech="React Vite Tailwind Node Express MongoDB Firestore Dijkstra QR">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-hospital"></i> Full-Stack</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-hospital"></i> Smart Hospital Navigation</h3>
+                        <p>Intelligent multi-floor indoor navigation system with SVG/canvas maps, Dijkstra pathfinding with dynamic blockage rerouting, emergency evacuation alerts, doctor directory, and QR check-in.</p>
+                        <div class="project-tech">
+                            <span>React 18</span><span>Node/Express</span><span>MongoDB</span><span>Firestore</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://hospital-navigation-beta.vercel.app/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/Hospital-Navigation" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. VoiceIQ -->
+                <article class="project-card internship-card" data-category="aiml fullstack api" data-title="VoiceIQ AI Voice Analysis" data-tech="Python Flask Scikit-Learn Machine Learning MFCC Audio Chart.js REST API">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-brain"></i> AI / ML</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-microphone-lines"></i> VoiceIQ – AI Voice Analysis</h3>
+                        <p>Multi-task ML platform analyzing uploaded audio (WAV/MP3/FLAC/OGG/M4A/AAC) to predict Gender, Emotion, and Age with MFCC/waveform charts, CSV batch prediction, and exportable results.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Flask</span><span>Scikit-Learn</span><span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://voice-iq-tau.vercel.app/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/voice-IQ" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. SmartKrishi Share -->
+                <article class="project-card internship-card" data-category="fullstack api webapps" data-title="SmartKrishi Share" data-tech="React Tailwind Node Express MongoDB Atlas JWT Multer AGMARKNET">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-leaf"></i> Full-Stack</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-leaf"></i> SmartKrishi Share</h3>
+                        <p>Agricultural resource-sharing platform with role-based dashboards (Farmer/Admin), equipment rental booking with image uploads, crop marketplace, live AGMARKNET mandi prices, and weather.</p>
+                        <div class="project-tech">
+                            <span>React 18</span><span>Node/Express</span><span>MongoDB</span><span>JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://smart-krishi-3-djhd.onrender.com/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/Smart-Krishi-" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Smart Civic Connect -->
+                <article class="project-card internship-card" data-category="fullstack webapps" data-title="Smart Civic Connect" data-tech="Node Express MongoDB Mongoose JWT Glassmorphism JavaScript">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-city"></i> Full-Stack</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-city"></i> Smart Civic Connect</h3>
+                        <p>Civic complaint reporting platform for road, water, electricity, and sanitation issues with a responsive Glassmorphism UI and secure JWT-authenticated admin review dashboard.</p>
+                        <div class="project-tech">
+                            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://smart-civic-1-15mt.onrender.com/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/Smart_Civic" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Online Voting System -->
+                <article class="project-card internship-card" data-category="fullstack webapps" data-title="Online Voting System" data-tech="Python Flask HTML CSS JavaScript">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-check-to-slot"></i> Flask App</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Oct 2025</span>
+                        </div>
+                        <h3><i class="fa-solid fa-check-to-slot"></i> Online Voting System</h3>
+                        <p>Flask-based web voting application allowing users to vote for candidates, view live results, and persist vote tallies cleanly.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Flask</span><span>HTML5/CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://online-voting-system-tlqt.onrender.com/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/Online-Voting-System" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Agmarket Price Prediction -->
+                <article class="project-card internship-card" data-category="aiml api" data-title="Agmarket Price Prediction" data-tech="Python Streamlit Machine Learning Pandas Scikit-Learn Agriculture">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-chart-line"></i> AI / ML</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Nov 2025</span>
+                        </div>
+                        <h3><i class="fa-solid fa-chart-line"></i> Agmarket Price Prediction</h3>
+                        <p>Machine learning application predicting agricultural commodity prices from historical Agmarknet datasets with interactive state- and district-wise Streamlit forms.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Streamlit</span><span>Scikit-Learn</span><span>Pandas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Agmarket_Price_Prediction" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Late Comers Management System -->
+                <article class="project-card internship-card" data-category="fullstack productivity" data-title="Late Comers Management System" data-tech="Python Flask SQLite Database Institution">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-user-clock"></i> Full-Stack</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Dec 2025</span>
+                        </div>
+                        <h3><i class="fa-solid fa-user-clock"></i> Late Comers Management System</h3>
+                        <p>Institutional Flask and SQLite system for logging, tracking, and managing student late arrivals with dedicated student and teacher portals.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Flask</span><span>SQLite</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/late-comers-management-system" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. AI Registration -->
+                <article class="project-card internship-card" data-category="aiml productivity" data-title="AI Registration" data-tech="Python AI Automation Form">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-robot"></i> AI / Automation</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-robot"></i> AI Registration</h3>
+                        <p>Python-based AI tool designed to manage registrations and automate form-processing workflows.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Automation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Ai-registration" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Expenzr Pro -->
+                <article class="project-card internship-card" data-category="webapps productivity" data-title="Expenzr Pro Expense Tracker Web Application" data-tech="JavaScript HTML5 CSS3 SVG Analytics LocalStorage Budget Finance">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-wallet"></i> Finance App</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Oct 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-wallet"></i> Expenzr Pro – Expense Tracker</h3>
+                        <p>Personal finance dashboard with 11+ categories, card/table views, native dialog editing, undoable deletes, monthly budget ceilings, interactive SVG analytics, and LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>SVG Charts</span><span>LocalStorage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Expense-Tracker-Web-Application" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. PulseCMS -->
+                <article class="project-card internship-card" data-category="webapps productivity" data-title="PulseCMS Client-Side Blog CMS" data-tech="JavaScript ES6 Modules Markdown LocalStorage CRUD JSON">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-newspaper"></i> CMS</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-newspaper"></i> PulseCMS – Blog Manager</h3>
+                        <p>Client-side blog CMS featuring full CRUD, draft/publish workflow, split-screen Markdown editor with live preview, reading-time calculation, theme toggle, and JSON backup import/export.</p>
+                        <div class="project-tech">
+                            <span>ES6 Modules</span><span>Markdown</span><span>LocalStorage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Client-Side-Blog-CMS" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11. Interactive Resume Builder -->
+                <article class="project-card internship-card" data-category="webapps productivity" data-title="Interactive Resume Builder" data-tech="JavaScript HTML5 CSS3 PDF Export A4 Templates">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-file-lines"></i> Productivity</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-file-lines"></i> Interactive Resume Builder</h3>
+                        <p>Form-driven resume builder with real-time two-way data binding, 4 switchable professional templates, custom theming, live A4 overflow detection, and clean PDF export.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>HTML5</span><span>Print CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/-Resume-Builder" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12. Lexicon Dictionary -->
+                <article class="project-card internship-card" data-category="api webapps" data-title="Lexicon Dictionary Word Lookup App" data-tech="JavaScript Free Dictionary API REST Async CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-book"></i> REST API</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-book"></i> Lexicon – Dictionary App</h3>
+                        <p>Fast English dictionary and word lookup web app powered by the Free Dictionary API with clean typography, definitions, and responsive UI.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>Dictionary API</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Dictionary-Word-Lookup-App" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 13. SmartBudget -->
+                <article class="project-card internship-card" data-category="productivity webapps" data-title="SmartBudget Monthly Budget Planner" data-tech="JavaScript Chart.js Expense Analytics HTML5 CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-chart-pie"></i> Analytics</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-chart-pie"></i> SmartBudget – Budget Planner</h3>
+                        <p>Monthly budget planner and expense analytics app with custom category budget thresholds and interactive Chart.js visualizations.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>Chart.js</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Budget-Planner" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 14. SavorVault Recipe Book -->
+                <article class="project-card internship-card" data-category="webapps productivity" data-title="SavorVault Recipe Book" data-tech="JavaScript CRUD LocalStorage Timer Cooking Categories">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-utensils"></i> Web App</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-utensils"></i> SavorVault – Recipe Book</h3>
+                        <p>Personal recipe manager featuring full CRUD, category filtering, interactive cooking mode with servings scaling, step progress tracking, built-in kitchen timer, and LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>LocalStorage</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Recipe-Book-" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 15. Meme Studio Pro -->
+                <article class="project-card internship-card" data-category="interactive webapps" data-title="Meme Studio Pro Meme Generator" data-tech="JavaScript HTML5 Canvas FileReader Glassmorphism CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-image"></i> Canvas Studio</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Meme Studio Pro</h3>
+                        <p>Interactive meme generator studio built with the HTML5 Canvas API, FileReader API, and CSS3 Glassmorphism for real-time meme creation and export.</p>
+                        <div class="project-tech">
+                            <span>HTML5 Canvas</span><span>JavaScript</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Meme-Generator" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 16. AuraSound Music Player -->
+                <article class="project-card internship-card" data-category="interactive webapps" data-title="AuraSound Music Player UI" data-tech="JavaScript HTML5 Audio API Web Audio API Glassmorphism CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-music"></i> Audio UI</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-music"></i> AuraSound – Music Player UI</h3>
+                        <p>Glassmorphic music player web application powered by the HTML5 Audio API and Web Audio API with full play/pause/skip playback controls and dynamic UI animations.</p>
+                        <div class="project-tech">
+                            <span>Web Audio API</span><span>JavaScript</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Music-Player-UI" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 17. HabitPulse -->
+                <article class="project-card internship-card" data-category="productivity webapps" data-title="HabitPulse Modern Habit Tracker" data-tech="JavaScript LocalStorage Streak Tracker HTML5 CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-fire"></i> Productivity</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-fire"></i> HabitPulse – Habit Tracker</h3>
+                        <p>Daily habit and streak tracking web application designed to build consistent routines and visualize weekly progress with LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>LocalStorage</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Modern-Habit-Tracker-Web-App" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 18. Mock Chat UI -->
+                <article class="project-card internship-card" data-category="webapps interactive" data-title="Mock Chat UI" data-tech="JavaScript HTML5 CSS3 Chat Bot DOM">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-comments"></i> Interactive UI</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-message"></i> Mock Chat UI</h3>
+                        <p>Real-time simulated chat application featuring dynamic message bubbles, automated bot responses, typing indicators, timestamps, and auto-scroll.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Mock-Chat-UI" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 19. GitHub Profile Finder -->
+                <article class="project-card internship-card" data-category="api webapps" data-title="GitHub Profile Finder" data-tech="JavaScript GitHub API REST Async Fetch CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-code-branch"></i> GitHub REST API</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-brands fa-github-alt"></i> GitHub Profile Finder</h3>
+                        <p>Developer search dashboard consuming the GitHub REST API to fetch user avatars, bios, public repositories, follower counts, and profile statistics.</p>
+                        <div class="project-tech">
+                            <span>Async/Await</span><span>GitHub API</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/GitHub-Profile-Finder" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 20. Recipe Finder App -->
+                <article class="project-card internship-card" data-category="api webapps" data-title="Recipe Finder App" data-tech="JavaScript MealDB API Fetch Search Modal CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-utensils"></i> Food API</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-bowl-food"></i> Recipe Finder App</h3>
+                        <p>Culinary discovery app allowing users to search recipes by name or ingredients via TheMealDB API with interactive modal views and cooking instructions.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>MealDB API</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Recipe-Finder-App" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 21. Memory Matching Game -->
+                <article class="project-card internship-card" data-category="interactive" data-title="Memory Matching Game" data-tech="JavaScript Game Logic CSS Grid 3D Flip DOM">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-puzzle-piece"></i> Game</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-clone"></i> Memory Matching Game</h3>
+                        <p>Browser-based card memory game built with CSS 3D flip transforms, Fisher-Yates shuffling, move counter, live timer, and winning modal.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS 3D Flip</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Memory-Matching-Game" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 22. Weather Application -->
+                <article class="project-card internship-card" data-category="api webapps" data-title="Weather Application" data-tech="JavaScript OpenWeather API Geolocation Async CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-cloud-sun"></i> Weather API</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-cloud-sun-rain"></i> Weather Application</h3>
+                        <p>Responsive weather dashboard showing live temperature, humidity, wind velocity, and dynamic weather icons via OpenWeather REST API.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>OpenWeather API</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Weather-Application" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 23. Expense Tracker -->
+                <article class="project-card internship-card" data-category="productivity webapps" data-title="Expense Tracker" data-tech="JavaScript LocalStorage Finance DOM">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-money-bill-transfer"></i> Finance</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-money-bill-transfer"></i> Expense Tracker</h3>
+                        <p>Personal budget manager computing real-time income, expenses, and net balance with categorized transactions and LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>LocalStorage</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Expense-Tracker" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 24. Product Listing Page -->
+                <article class="project-card internship-card" data-category="webapps" data-title="Product Listing Page" data-tech="JavaScript E-Commerce Filter Sort Cart CSS Grid">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-cart-shopping"></i> E-Commerce</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-shop"></i> Product Listing Page</h3>
+                        <p>E-commerce catalog featuring instant search, price and category filters, sorting controls, and an interactive Add-to-Cart drawer.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS Grid</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Product-Listing-Page" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 25. Quiz App -->
+                <article class="project-card internship-card" data-category="interactive webapps" data-title="Interactive Quiz App" data-tech="JavaScript Quiz Timer Scoring DOM">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-circle-question"></i> Quiz</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-graduation-cap"></i> Interactive Quiz App</h3>
+                        <p>Dynamic quiz engine with randomized multiple-choice questions, countdown timers, instant answer feedback, and score breakdown.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS3</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/QuizApp" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 26. Notes App -->
+                <article class="project-card internship-card" data-category="productivity webapps" data-title="Notes App" data-tech="JavaScript CRUD LocalStorage Tags Search">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-note-sticky"></i> Notes</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-pen-to-square"></i> Notes Application</h3>
+                        <p>Note-taking app providing full CRUD operations, custom color tagging, instant search filtering, and LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>LocalStorage</span><span>CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Notes-App" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 27. To-Do List App -->
+                <article class="project-card internship-card" data-category="productivity webapps" data-title="To-Do List App" data-tech="JavaScript Task Manager Filter LocalStorage">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-list-check"></i> Task Manager</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-square-check"></i> To-Do List App</h3>
+                        <p>Daily task tracker supporting add, edit, completion toggle, status tabs (All, Active, Completed), and LocalStorage persistence.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS3</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/ToDolist" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 28. Age Calculator -->
+                <article class="project-card internship-card" data-category="productivity" data-title="Age Calculator" data-tech="JavaScript Date Math Validation HTML5 CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-calculator"></i> Utility</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-calendar-days"></i> Age Calculator</h3>
+                        <p>Precision chronological date calculator computing exact years, months, and days with leap-year handling and real-time input validation.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS3</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Age-Calculator-" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 29. Smartwatch UI Demo -->
+                <article class="project-card internship-card" data-category="interactive productivity" data-title="Smartwatch UI Demo" data-tech="JavaScript Digital Clock Stopwatch CSS3">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-clock"></i> Wearable UI</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Aug 2026</span>
+                        </div>
+                        <h3><i class="fa-solid fa-stopwatch"></i> Smartwatch UI Demo</h3>
+                        <p>Interactive digital smartwatch interface featuring a live clock, precision stopwatch, and interchangeable strap themes.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span><span>CSS3</span><span>HTML5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/darshant12/Smartwatch" target="_blank" class="btn btn-primary-small"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 30. Form Handling -->
+                <article class="project-card internship-card" data-category="webapps productivity" data-title="Form Handling" data-tech="HTML5 CSS3 JavaScript Validation Forms">
+                    <div class="project-info">
+                        <div class="card-header-flex">
+                            <span class="project-badge"><i class="fa-solid fa-rectangle-list"></i> Web Forms</span>
+                            <span class="project-date"><i class="fa-regular fa-calendar"></i> Nov 2025</span>
+                        </div>
+                        <h3><i class="fa-solid fa-rectangle-list"></i> Form Handling</h3>
+                        <p>Clean responsive web form implementation with structured client-side validation and deployed demo.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://form-handling-ashy.vercel.app/" target="_blank" class="btn btn-primary-small"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/darshant12/FORM-HANDLING" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Empty State for Search -->
+            <div id="noResults" class="no-results-state" style="display: none;">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                <h3>No matching projects found</h3>
+                <p>Try searching for a different keyword like "React", "Python", "API", "Game", or "MongoDB".</p>
+                <button id="resetSearchBtn" class="btn btn-primary-small">Show All Projects</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Designed &amp; Built by Darshan T Kamati</p>
+            <div class="social-links">
+                <a href="https://github.com/darshant12/" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/darshan-t-kamati-523a94324" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="mailto:darshantkamati@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js?v=5"></script>
+</body>
+</html>
